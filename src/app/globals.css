@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f6f4ee;
+  --ink: #15140f;
+  --ink-soft: #5c584e;
+  --ink-faint: #6b6558;
+  --navy: #22345c;
+  --navy-strong: #16223d;
+  --ochre: #a9701f;
+  --line: rgba(21, 20, 15, 0.13);
+  --line-strong: rgba(21, 20, 15, 0.24);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #131210;
+    --ink: #efeae0;
+    --ink-soft: #b3ac9c;
+    --ink-faint: #8a8375;
+    --navy: #9fb2dd;
+    --navy-strong: #c4d0ec;
+    --ochre: #d99f4f;
+    --line: rgba(239, 234, 224, 0.14);
+    --line-strong: rgba(239, 234, 224, 0.26);
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-navy: var(--navy);
+  --color-navy-strong: var(--navy-strong);
+  --color-ochre: var(--ochre);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+
+  --font-serif: var(--font-newsreader);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-plex-mono);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  ::selection {
+    background: var(--color-navy);
+    color: var(--color-paper);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
