@@ -1,82 +1,66 @@
-# CoDesignAI: Demo Video Script (v2)
+# CoDesignAI: Demo Video Script (v3, as rendered)
 
-**Format:** voiceover + screen recording + title cards
-**Target length:** about 3 min 45 s (about 500 words of voiceover at 140 wpm)
-**Source footage:** `Meeting_with_Pankaj_Kumar_-_RD-20261128_221138` (2:31, no audio). `Footage` timestamps refer to this file.
-**Messaging source:** the *CoDesign AI* deck (Nov 28): Coforge Experience, powered by CXNova; 20+ agents; Design Brain; Agentic Orchestration; Discover, Define, Design, Validate.
-**Demo scenario on screen:** Peabody, the *My Peabody* "Report a repair" journey.
+**Runtime:** 4:01 · 1920×1080 · 25 fps · AI voiceover (Kokoro, voice *af_heart*) + ambient music bed
+**Messaging source:** CoDesign AI deck (Nov 28): Coforge Experience, powered by CXNova; 20+ agents; Design Brain; agentic orchestration; Discover / Define / Design / Validate.
+**Footage:** `Meeting_with_Pankaj_Kumar_-_RD-20261128_221138` (2:31, silent). Footage times below are **file time** (the on-screen Teams clock runs about 29 s ahead).
 
-> **Naming:** per the deck, the offering is **CoDesignAI from Coforge Experience, powered by CXNova**, and **Craft.AI** is one of its agents (UX ideas, copy and concepts). The product UI shows the whole workspace as "Craft AI · A Coforge Solution", so the script introduces Craft AI as *the workspace where CoDesignAI's agents come together*. If the UI is renamed before launch, drop that line.
 
----
+## ACT 1 · The hook
 
-## ACT 1: The hook (about 0:00–0:45)
+| # | Time | Visual | Voiceover |
+|---|---|---|---|
+| 1 | 0:00 | Type-on headline on dark gradient; underline sweep. | Great experiences start long before a screen is designed. |
+| 2 | 0:05 | Four glass cards: Customers, Journeys, Brand, Inclusion. | They start with understanding. Who your customers are. Where their journeys break. What your brand stands for. And who might be left out. |
+| 3 | 0:13 | Research files pile up; "Week 1 → Week 5" counter. | That groundwork is what makes design work. It's also what takes the longest. Weeks of audits, research and alignment, before the first idea is drawn. |
+| 4 | 0:23 | Files collapse into a glowing core; 12 agent chips orbit and light up. "Minutes, ~~not weeks~~." | Now imagine a team of AI agents doing that groundwork with you. Auditing, researching, mapping and checking. In minutes, not weeks. |
+| 5 | 0:33 | Blank canvas fills with brand tokens, persona, WCAG and pain-point chips. | So your designers start with full context. Not a blank screen. |
 
-| # | Visual | Voiceover |
-|---|---|---|
-| 1 | **Black screen, then text types on:** *"Great experiences start long before a screen is designed."* | Great experiences start long before a screen is designed. |
-| 2 | **Slow montage:** a customer on their phone, a journey map on a wall, brand guidelines, an accessibility checklist. | They start with understanding. Who your customers are. Where their journeys break. What your brand stands for. And who might be left out. |
-| 3 | **Montage speeds up:** audit spreadsheets, research notes and review tabs pile up. Caption: *Weeks of groundwork.* | That groundwork is what makes design work. It's also what takes the longest: weeks of audits, research and alignment before the first idea is drawn. |
-| 4 | **Hard cut to a clean frame. Text:** *"What if the groundwork took minutes?"* Agent icons light up one by one. | Now imagine a team of AI agents doing that groundwork with you. Auditing, researching, mapping and checking in minutes, not weeks. |
-| 5 | **Text:** *"Start with full context. Not a blank screen."* | So your designers start with full context, not a blank screen. |
+## ACT 2 · The platform
 
-## ACT 2: The platform (about 0:45–1:15)
+| # | Time | Visual | Voiceover |
+|---|---|---|---|
+| 6 | 0:38 | "Coforge Experience introduces" → **CoDesignAI** letter reveal → "Powered by CXNova". | That's CoDesignAI, from Coforge Experience. Powered by CXNova, our AI-led customer experience platform. |
+| 7 | 0:47 | Three cards: Design Agents (20+), Design Brain, Agentic Orchestration; "Designers approve every step". | It pairs our creative expertise with more than twenty AI agents. A Design Brain keeps every output on-brand and in context. And agentic orchestration links the agents end to end, with designers approving every step. |
+| 8 | 1:03 | Discover → Define → Design → Validate lane with agents and the Design Brain bar; zooms into the Craft AI home screen. | The agents follow the design process. Discover. Define. Design. Validate. Here's how it comes together. |
 
-| # | Visual | Voiceover |
-|---|---|---|
-| 6 | **Title card:** Coforge Experience, then **CoDesignAI**, with *Powered by CXNova* beneath. | That's **CoDesignAI** from Coforge Experience, powered by **CXNova**, our AI-led customer experience platform. |
-| 7 | **Deck slide 1 graphic:** three blocks: Design Agents, Design Brain, Agentic Orchestration. | It pairs our creative expertise with more than twenty AI agents. The **Design Brain** keeps every output on-brand and in context, and **agentic orchestration** links the agents end to end, with designers approving every step. |
-| 8 | **Deck slide 2 lane:** Discover, Define, Design, Validate. Then cut to `0:00–0:08`, the Craft AI home prompt. | The agents follow the design process: discover, define, design, validate. Here's how it looks in **Craft AI**, the workspace where they come together. |
+## ACT 3 · The agents in action
 
-## ACT 3: The agents in action (about 1:10–3:15)
+| # | Time | Visual | Voiceover |
+|---|---|---|---|
+| 9 | 1:11 | **Footage** (file 0:09–0:16): Tools grid. Phase chip 01 Discover. | Every project starts with discovery. |
+| 10 | 1:15 | **Footage** (0:16–0:18): Site Intelligence modal, zoom in. | Site Intelligence maps a site's structure and content. |
+| 11 | 1:19 | **Footage** (0:32–0:34): Heuristic Auditor modal. | The Heuristic Auditor reviews any journey against Nielsen's ten heuristics, ranked by severity. |
+| 12 | 1:26 | **Footage** (0:41–0:43): Automated accessibility audit; "WCAG 2.2 AA" badge and source chips. | And accessibility starts on day one. The audit checks a live site, a Figma file or a screenshot against WCAG 2.2 AA. |
+| 13 | 1:36 | **Footage** (0:37–0:39): Maturity calculator + five-dimension score card. | While the Maturity Calculator scores the organisation, and builds a ninety-day roadmap. |
+| 14 | 1:42 | **Footage** (1:15–1:25): Peabody workspace; chips Requirements, Research, Repair pain points, Compliance, Brand system. | Everything we learn lands in one project. Requirements, research, residents' repair pain points, and compliance standards. That's the context every agent works from. |
+| 15 | 1:54 | **Footage** montage: Style guide extractor (0:20) → Peabody (0:46) → component kit (0:53) → IAG Cargo / Princess Cruises (0:57–1:01). | In design, the Brand and Experience Studio turns any brand into a living design system. The Style Guide Extractor measures tokens from the real, rendered site. So nothing is guessed. |
+| 16 | 2:07 | **Footage** (1:04–1:09): "Design a system, in minutes". | And a new system takes minutes. Point it at a website, a repo, or a brand file. |
+| 17 | 2:13 | **Footage** (1:33–1:35): agent chat with confirmed questions; prompt typed in an overlay bar. | Then the prototyping agent takes a prompt, and the system. Design the first three screens of Peabody's Report a repair journey. Like a good designer, it asks questions first. |
+| 18 | 2:25 | **Footage**, phone extracted (1:38–1:45): emergency check → call panel; three benefit cards. | And because it knows the context, it puts safety first. An emergency check, a twenty-four hour line, and gas and water advice, exactly where a worried resident needs it. |
+| 19 | 2:37 | Phone held; four cards from the agent's notes: 4.5:1, 44pt+, 200%, screen-reader labels. | It's accessible from the first draft. |
+| 20 | 2:42 | **Footage** (1:50–1:54): code view, zoom toward Export / Share. | And it's real code. Ready to share, export, or hand to engineering. |
+| 21 | 2:47 | **Footage** (0:28, 0:32): Scan pattern & heatmap + heuristic modals; "Design ⇄ Validate" loop card. | Then we validate. Scan Pattern and Heatmap predicts where people will look, and the heuristic and accessibility checks run again on the new design. Feedback loops straight back into design. |
 
-### 01 Discover
-| # | Footage | Voiceover |
-|---|---|---|
-| 9 | `0:08–0:44` **Tools** grid, slow scroll. Lower-third: *01 Discover*. | Every project starts with discovery. |
-| 10 | `0:44–0:47` **Site intelligence**. | **Site Intelligence** maps a site's structure and content. |
-| 11 | `1:00–1:04` **Heuristic auditor**. | The **Heuristic Auditor** reviews any journey against Nielsen's ten heuristics, ranked by severity. |
-| 12 | `1:08–1:12` **Automated accessibility audit** (Website / Figma / Attachment), then `1:04–1:08` **Maturity calculator**. | And accessibility starts on day one. The **Accessibility Audit** checks a live site, a Figma file or a screenshot against WCAG 2.2 AA, and the **Maturity Calculator** scores the organisation and produces a 90-day roadmap. |
+## ACT 4 · The Design Brain (knowledge graph)
 
-### 02 Define
-| # | Footage | Voiceover |
-|---|---|---|
-| 13 | `1:38–1:50` **Peabody project workspace**: requirements, *repair-pain-points*, research, context; suggested *Compliance* folder (WCAG, GDPR). Lower-third: *02 Define*. | Everything we learn lands in one project: requirements, research, residents' repair pain points and compliance standards. That's the context every agent works from. |
+| # | Time | Visual | Voiceover |
+|---|---|---|---|
+| 22 | 3:00 | **Knowledge graph build**: project node, 8 hubs (Requirements, Research insights, Brand rules, Design tokens, Accessibility rules, Components, Screens, Pattern learnings), ~100 nodes grow outward. | Underneath it all is the Design Brain. A living knowledge graph. |
+| 23 | 3:05 | **Relationship trace**: graph dims; a glowing path links Research insight → Requirement → Screen · Emergency check ← Accessibility rule · 4.5:1 ← Brand token · teal. | Every requirement, brand rule, research insight and design decision becomes a connected node. So agents don't just read files. They understand how everything relates. |
+| 24 | 3:17 | **Footage** (2:03–2:17): live Craft AI knowledge graph; counters 293 nodes / 404 links; legend chips. | In this one project, nearly three hundred nodes and four hundred links. Brand tokens, research, requirements and screens, all connected. |
+| 25 | 3:26 | **Learning loop**: "Designer choice" pulses into Pattern learnings; hub flashes; counter climbs. | And it learns. Every choice our designers make feeds back into the brain. So every project starts smarter than the last. |
 
-### 03 Design
-| # | Footage | Voiceover |
-|---|---|---|
-| 14 | `0:47–0:56` **Style guide extractor**, then `1:15–1:30` **Design systems** (Peabody, IAG Cargo, Princess Cruises). Lower-third: *03 Design*. | The **Brand & Experience Studio** turns a brand into a living design system. The **Style Guide Extractor** measures tokens from the real, rendered site, so they're never guessed. |
-| 15 | `1:30–1:37` **"Design a system, in minutes"**. | A new system takes minutes. Point it at a website, a repo or a brand file. |
-| 16 | `2:01–2:05` Prompt: *"Design the first 3 screens of the Report a repair journey…"*; agent asks clarifying questions. | Then the **prototyping agent** takes a prompt and the system: *design the first three screens of Peabody's "Report a repair" journey.* Like a good designer, it asks questions first. |
-| 17 | `2:05–2:13` Clickable prototype: emergency banner, then *"Is this an emergency?"*, then the gas, water and power safety panel. | And because it knows the context, it puts safety first: an emergency check, a 24-hour line, and gas and water advice exactly where a worried resident needs it. |
-| 18 | Zoom on the agent's notes: *4.5:1 contrast, 44pt targets, reflows at 200% text*. Then `2:13–2:25` code, Export / Share. | It's accessible from the first draft, and it's real code, ready to share, export to Figma or hand to engineering. |
+## ACT 5 · Close
 
-### 04 Validate
-| # | Footage | Voiceover |
-|---|---|---|
-| 19 | `0:56–1:00` **Scan pattern & heatmap**, then `1:00–1:04` Heuristic auditor again. Lower-third: *04 Validate*. | Then we validate. **Scan Pattern & Heatmap** predicts where people will look, and the heuristic and accessibility checks run again on the new design. Feedback loops straight back into design. |
-
-### Underneath: the Design Brain
-| # | Footage | Voiceover |
-|---|---|---|
-| 20 | `2:29–2:41` **Knowledge graph** (293 nodes, 404 links), zooming into the cluster. | Underneath it all is the **Design Brain**, a knowledge graph of client context, brand rules and the design learnings from years of projects. It gets smarter with every choice our designers make. |
-
-## ACT 4: Close (about 3:15–3:45)
-
-| # | Visual | Voiceover |
-|---|---|---|
-| 21 | **Impact card:** *80% faster prototyping & design systems · 3x more concepts explored · 100% of AI outputs human-reviewed* | The result: up to eighty percent faster prototyping and design systems, three times more concepts explored, and every AI-assisted output reviewed by a person. |
-| 22 | **Card:** *AI proposes. Designers decide.* | AI proposes. Designers decide. |
-| 23 | **End card:** *CoDesignAI · Coforge Experience · Powered by CXNova* + CTA. | Great experiences still start long before a screen is designed. Now, they start faster. **CoDesignAI.** |
-
----
+| # | Time | Visual | Voiceover |
+|---|---|---|---|
+| 26 | 3:35 | Count-up stats: 80% · 3× · 100%. | The result. Up to eighty percent faster prototyping and design systems. Three times more concepts explored. And every AI-assisted output, reviewed by a person. |
+| 27 | 3:46 | "AI proposes. / Designers decide." | AI proposes. Designers decide. |
+| 28 | 3:50 | Bookend line → "Now, they start faster." → CoDesignAI lockup, "Coforge Experience · Powered by CXNova". | Great experiences still start long before a screen is designed. Now, they start faster. CoDesignAI. |
 
 ## Production notes
 
-- **Agents in the deck but not in the footage:** research synthesis, journey mapping, Craft.AI concepts, Figma export, design review and brand auditor. Record them if they're demo-ready. Otherwise the voiceover above only names agents that appear on screen, plus the deck's process graphic.
-- **Results not shown:** Discover and Validate agents appear only as input forms. A recorded run of the heuristic audit or heatmap would make those scenes much stronger.
-- **Trim:** the Teams intro card (`0:00`), "Waiting for others to join" (`2:49–end`), the "sharing your screen" bar, and the PK avatar tile.
-- **Audio:** the recording is silent, so the voiceover must be recorded or generated.
-- **Hook:** the opening line is the hook's thesis, and the close repeats it as a bookend. The AI turn comes at scene 4, so the first 20 seconds stay human and story-led.
-- **Client names on screen:** Peabody, IAG Cargo and Princess Cruises. Check clearance, or blur them.
+- **Knowledge graph:** the Design Brain gets four beats (about 40 s): the graph build, a relationship trace, the live product graph with real counts (293 nodes, 404 links from the UI), and the learning loop. Hub names and the traced path are illustrative of the concept, not a literal export of the Peabody graph.
+- **Not shown as real output:** Discover and Validate agents appear as their input forms only. The maturity score card dots are illustrative.
+- **Client names on screen:** Peabody, IAG Cargo and Princess Cruises. Confirm clearance before external use.
+- **Voice:** AI-generated placeholder. Swap in a human read using the same timings (captions file: `codesignai-demo.srt`).
