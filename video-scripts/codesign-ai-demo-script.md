@@ -2,7 +2,7 @@
 
 **Runtime:** 1:53 · 1920×1080 · 25 fps · AI voiceover + ambient music bed
 **Look:** Coforge styling from the Forge-X product screens and the CoDesign AI deck: off-white page, white cards, black type, orange `#F05A28` accent, orange-to-magenta gradient for emphasis only. CXNova logo in the corner and on the title and end cards.
-**Attribution:** "Experience HBU" (horizontal business unit), not "Coforge Experience".
+**Attribution:** "Experience HBU" (horizontal business unit).
 **Example scenario:** a housing repairs app, white-labelled. The client name and logo are blurred wherever they appear in the footage.
 
 | # | Time | Visual | Voiceover |
