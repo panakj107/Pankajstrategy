@@ -11,81 +11,85 @@ They start with research, audits and brand alignment. Work that usually takes we
 Now, a team of AI agents does that groundwork with you. In minutes, not weeks.
 
 4
-00:00:16,199 --> 00:00:20,850
-Meet CoDesignAI. Powered by CXNova, a Coforge solution.
+00:00:16,199 --> 00:00:21,362
+Meet CoDesignAI, from Experience HBU. Powered by CXNova.
 
 5
-00:00:22,049 --> 00:00:26,217
+00:00:22,561 --> 00:00:26,729
 20+ agents across discover, define, design and validate.
 
 6
-00:00:26,217 --> 00:00:28,897
+00:00:26,729 --> 00:00:29,409
 With designers approving every step.
 
 7
-00:00:29,697 --> 00:00:34,712
+00:00:30,209 --> 00:00:35,224
 Discovery starts in one workspace. Site Intelligence maps the site.
 
 8
-00:00:34,712 --> 00:00:38,006
+00:00:35,224 --> 00:00:38,518
 The Heuristic Auditor reviews every journey.
 
 9
-00:00:38,006 --> 00:00:42,497
+00:00:38,518 --> 00:00:43,009
 And accessibility is checked against WCAG 2.2, from day one.
 
 10
-00:00:43,297 --> 00:00:48,374
-Everything lands in one project. Requirements, research, and residents' pain points.
+00:00:43,809 --> 00:00:47,059
+Take one example scenario, a housing repairs app.
 
 11
-00:00:49,175 --> 00:00:54,551
-The Brand Studio turns any brand into a living design system, measured from the real site.
+00:00:47,059 --> 00:00:51,702
+Requirements, research and residents' pain points, all in one project.
 
 12
-00:00:55,351 --> 00:01:00,172
-Then the prototyping agent takes a single prompt, and asks the right questions first.
+00:00:52,503 --> 00:00:57,879
+The Brand Studio turns any brand into a living design system, measured from the real site.
 
 13
-00:01:00,972 --> 00:01:04,270
-Because it knows the context, it puts safety first.
+00:00:58,679 --> 00:01:03,500
+Then the prototyping agent takes a single prompt, and asks the right questions first.
 
 14
-00:01:04,270 --> 00:01:09,249
-An emergency check, a 24-hour line, and it's accessible from the first draft.
+00:01:04,300 --> 00:01:07,598
+Because it knows the context, it puts safety first.
 
 15
-00:01:10,049 --> 00:01:12,033
-And it's real code, ready to ship.
+00:01:07,598 --> 00:01:12,577
+An emergency check, a 24-hour line, and it's accessible from the first draft.
 
 16
-00:01:13,449 --> 00:01:18,740
-Scan Pattern and Heatmap predicts attention, and every audit re-runs on the new design.
+00:01:13,377 --> 00:01:15,361
+And it's real code, ready to ship.
 
 17
-00:01:19,540 --> 00:01:21,869
-Underneath it all is the Design Brain.
+00:01:16,777 --> 00:01:22,068
+Scan Pattern and Heatmap predicts attention, and every audit re-runs on the new design.
 
 18
-00:01:21,869 --> 00:01:27,263
-A living knowledge graph, where every requirement, brand rule and decision is connected.
+00:01:22,868 --> 00:01:25,197
+Underneath it all is the Design Brain.
 
 19
-00:01:28,063 --> 00:01:31,562
-Nearly 300 connected nodes, in a single project.
+00:01:25,197 --> 00:01:30,591
+A living knowledge graph, where every requirement, brand rule and decision is connected.
 
 20
-00:01:32,361 --> 00:01:34,686
-And it learns, from every designer choice.
+00:01:31,391 --> 00:01:34,890
+Nearly 300 connected nodes, in a single project.
 
 21
-00:01:35,761 --> 00:01:39,527
-Up to 80% faster prototyping. 3× more concepts.
+00:01:35,689 --> 00:01:38,014
+And it learns, from every designer choice.
 
 22
-00:01:39,527 --> 00:01:42,652
-And every output, reviewed by a person.
+00:01:39,089 --> 00:01:42,855
+Up to 80% faster prototyping. 3× more concepts.
 
 23
-00:01:43,452 --> 00:01:47,228
+00:01:42,855 --> 00:01:45,980
+And every output, reviewed by a person.
+
+24
+00:01:46,780 --> 00:01:50,556
 AI proposes. Designers decide. CoDesignAI.
