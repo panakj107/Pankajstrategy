@@ -1,199 +1,91 @@
 1
-00:00:00,350 --> 00:00:03,678
+00:00:00,300 --> 00:00:03,628
 Great experiences start long before a screen is designed.
 
 2
-00:00:05,750 --> 00:00:10,149
-They start with understanding. Who your customers are. Where their journeys break.
+00:00:04,700 --> 00:00:09,671
+They start with research, audits and brand alignment. Work that usually takes weeks.
 
 3
-00:00:10,149 --> 00:00:13,046
-What your brand stands for. And who might be left out.
+00:00:10,471 --> 00:00:15,399
+Now, a team of AI agents does that groundwork with you. In minutes, not weeks.
 
 4
-00:00:14,146 --> 00:00:18,802
-That groundwork is what makes design work. It's also what takes the longest.
+00:00:16,199 --> 00:00:20,850
+Meet CoDesignAI. Powered by CXNova, a Coforge solution.
 
 5
-00:00:18,802 --> 00:00:23,213
-Weeks of audits, research and alignment, before the first idea is drawn.
+00:00:22,049 --> 00:00:26,217
+20+ agents across discover, define, design and validate.
 
 6
-00:00:24,313 --> 00:00:28,397
-Now imagine a team of AI agents doing that groundwork with you.
+00:00:26,217 --> 00:00:28,897
+With designers approving every step.
 
 7
-00:00:28,397 --> 00:00:32,740
-Auditing, researching, mapping and checking. In minutes, not weeks.
+00:00:29,697 --> 00:00:34,712
+Discovery starts in one workspace. Site Intelligence maps the site.
 
 8
-00:00:33,839 --> 00:00:37,508
-So your designers start with full context. Not a blank screen.
+00:00:34,712 --> 00:00:38,006
+The Heuristic Auditor reviews every journey.
 
 9
-00:00:38,639 --> 00:00:42,092
-That's CoDesignAI, from Coforge Experience.
+00:00:38,006 --> 00:00:42,497
+And accessibility is checked against WCAG 2.2, from day one.
 
 10
-00:00:42,092 --> 00:00:46,831
-Powered by CXNova, our AI-led customer experience platform.
+00:00:43,297 --> 00:00:48,374
+Everything lands in one project. Requirements, research, and residents' pain points.
 
 11
-00:00:47,931 --> 00:00:52,126
-It pairs our creative expertise with more than 20 AI agents.
+00:00:49,175 --> 00:00:54,551
+The Brand Studio turns any brand into a living design system, measured from the real site.
 
 12
-00:00:52,126 --> 00:00:56,182
-A Design Brain keeps every output on-brand and in context.
+00:00:55,351 --> 00:01:00,172
+Then the prototyping agent takes a single prompt, and asks the right questions first.
 
 13
-00:00:56,182 --> 00:01:02,544
-And agentic orchestration links the agents end to end, with designers approving every step.
+00:01:00,972 --> 00:01:04,270
+Because it knows the context, it puts safety first.
 
 14
-00:01:03,645 --> 00:01:08,745
-The agents follow the design process. Discover. Define. Design. Validate.
+00:01:04,270 --> 00:01:09,249
+An emergency check, a 24-hour line, and it's accessible from the first draft.
 
 15
-00:01:08,745 --> 00:01:10,770
-Here's how it comes together.
+00:01:10,049 --> 00:01:12,033
+And it's real code, ready to ship.
 
 16
-00:01:11,870 --> 00:01:13,918
-Every project starts with discovery.
+00:01:13,449 --> 00:01:18,740
+Scan Pattern and Heatmap predicts attention, and every audit re-runs on the new design.
 
 17
-00:01:15,470 --> 00:01:18,627
-Site Intelligence maps a site's structure and content.
+00:01:19,540 --> 00:01:21,869
+Underneath it all is the Design Brain.
 
 18
-00:01:19,727 --> 00:01:25,444
-The Heuristic Auditor reviews any journey against Nielsen's ten heuristics, ranked by severity.
+00:01:21,869 --> 00:01:27,263
+A living knowledge graph, where every requirement, brand rule and decision is connected.
 
 19
-00:01:26,545 --> 00:01:29,517
-And accessibility starts on day one.
+00:01:28,063 --> 00:01:31,562
+Nearly 300 connected nodes, in a single project.
 
 20
-00:01:29,517 --> 00:01:36,038
-The audit checks a live site, a Figma file or a screenshot against WCAG 2.2 AA.
+00:01:32,361 --> 00:01:34,686
+And it learns, from every designer choice.
 
 21
-00:01:37,138 --> 00:01:42,194
-While the Maturity Calculator scores the organisation, and builds a 90-day roadmap.
+00:01:35,761 --> 00:01:39,527
+Up to 80% faster prototyping. 3× more concepts.
 
 22
-00:01:43,294 --> 00:01:45,945
-Everything we learn lands in one project.
+00:01:39,527 --> 00:01:42,652
+And every output, reviewed by a person.
 
 23
-00:01:45,945 --> 00:01:51,117
-Requirements, research, residents' repair pain points, and compliance standards.
-
-24
-00:01:51,117 --> 00:01:53,833
-That's the context every agent works from.
-
-25
-00:01:54,933 --> 00:02:00,676
-In design, the Brand and Experience Studio turns any brand into a living design system.
-
-26
-00:02:00,676 --> 00:02:05,363
-The Style Guide Extractor measures tokens from the real, rendered site.
-
-27
-00:02:05,363 --> 00:02:06,816
-So nothing is guessed.
-
-28
-00:02:07,915 --> 00:02:12,758
-And a new system takes minutes. Point it at a website, a repo, or a brand file.
-
-29
-00:02:13,858 --> 00:02:17,520
-Then the prototyping agent takes a prompt, and the system.
-
-30
-00:02:17,520 --> 00:02:21,813
-Design the first three screens of Peabody's Report a repair journey.
-
-31
-00:02:21,813 --> 00:02:24,717
-Like a good designer, it asks questions first.
-
-32
-00:02:25,817 --> 00:02:29,430
-And because it knows the context, it puts safety first.
-
-33
-00:02:29,430 --> 00:02:36,590
-An emergency check, a 20-four hour line, and gas and water advice, exactly where a worried resident needs it.
-
-34
-00:02:37,690 --> 00:02:39,674
-It's accessible from the first draft.
-
-35
-00:02:42,690 --> 00:02:46,829
-And it's real code. Ready to share, export, or hand to engineering.
-
-36
-00:02:47,929 --> 00:02:48,980
-Then we validate.
-
-37
-00:02:48,980 --> 00:02:56,957
-Scan Pattern and Heatmap predicts where people will look, and the heuristic and accessibility checks run again on the new design.
-
-38
-00:02:56,957 --> 00:02:59,492
-Feedback loops straight back into design.
-
-39
-00:03:00,591 --> 00:03:04,346
-Underneath it all is the Design Brain. A living knowledge graph.
-
-40
-00:03:05,791 --> 00:03:11,731
-Every requirement, brand rule, research insight and design decision becomes a connected node.
-
-41
-00:03:11,731 --> 00:03:16,330
-So agents don't just read files. They understand how everything relates.
-
-42
-00:03:17,430 --> 00:03:21,322
-In this one project, nearly 300 nodes and 400 links.
-
-43
-00:03:21,322 --> 00:03:26,113
-Brand tokens, research, requirements and screens, all connected.
-
-44
-00:03:27,213 --> 00:03:31,571
-And it learns. Every choice our designers make feeds back into the brain.
-
-45
-00:03:31,571 --> 00:03:34,317
-So every project starts smarter than the last.
-
-46
-00:03:35,417 --> 00:03:40,055
-The result. Up to 80% faster prototyping and design systems.
-
-47
-00:03:40,055 --> 00:03:46,084
-3× more concepts explored. And every AI-assisted output, reviewed by a person.
-
-48
-00:03:47,183 --> 00:03:49,679
-AI proposes. Designers decide.
-
-49
-00:03:50,783 --> 00:03:55,226
-Great experiences still start long before a screen is designed.
-
-50
-00:03:55,226 --> 00:03:57,695
-Now, they start faster. CoDesignAI.
+00:01:43,452 --> 00:01:47,228
+AI proposes. Designers decide. CoDesignAI.
