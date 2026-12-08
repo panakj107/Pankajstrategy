@@ -1,0 +1,123 @@
+1
+00:00:00,300 --> 00:00:04,481
+Las grandes experiencias empiezan mucho antes de diseñar una pantalla.
+
+2
+00:00:05,281 --> 00:00:09,009
+Empiezan con investigación, auditorías y alineación de marca.
+
+3
+00:00:09,009 --> 00:00:11,148
+Un trabajo que suele tomar semanas.
+
+4
+00:00:11,948 --> 00:00:15,398
+Ahora, un equipo de agentes de IA hace ese trabajo contigo.
+
+5
+00:00:15,398 --> 00:00:16,919
+En minutos, no en semanas.
+
+6
+00:00:17,719 --> 00:00:21,297
+Te presentamos CoDesignAI, de Experience HBU.
+
+7
+00:00:21,297 --> 00:00:22,967
+Impulsado por CXNova.
+
+8
+00:00:24,167 --> 00:00:28,125
+Más de 20 agentes para descubrir, definir, diseñar y validar.
+
+9
+00:00:28,125 --> 00:00:30,460
+Con diseñadores aprobando cada paso.
+
+10
+00:00:31,260 --> 00:00:34,893
+El descubrimiento empieza en un solo espacio de trabajo.
+
+11
+00:00:34,893 --> 00:00:37,034
+Site Intelligence mapea el sitio.
+
+12
+00:00:37,034 --> 00:00:39,824
+El Heuristic Auditor revisa cada recorrido.
+
+13
+00:00:39,824 --> 00:00:42,419
+Y la accesibilidad se valida con WCAG 2.
+
+14
+00:00:42,419 --> 00:00:43,911
+2, desde el primer día.
+
+15
+00:00:44,711 --> 00:00:46,571
+Tomemos un escenario de ejemplo:
+
+16
+00:00:46,571 --> 00:00:48,664
+una app de reparaciones de vivienda.
+
+17
+00:00:48,664 --> 00:00:53,372
+Requisitos, investigación y los problemas de los residentes, todo en un proyecto.
+
+18
+00:00:54,172 --> 00:00:59,697
+El Brand Studio convierte cualquier marca en un sistema de diseño vivo, medido desde el sitio real.
+
+19
+00:01:00,497 --> 00:01:06,193
+Luego, el agente de prototipado toma una sola instrucción, y primero hace las preguntas correctas.
+
+20
+00:01:06,993 --> 00:01:09,864
+Como conoce el contexto, prioriza la seguridad.
+
+21
+00:01:09,864 --> 00:01:15,484
+Una verificación de emergencia, una línea de 24 horas, y accesible desde el primer borrador.
+
+22
+00:01:16,284 --> 00:01:18,631
+Y es código real, listo para producción.
+
+23
+00:01:19,684 --> 00:01:25,807
+Scan Pattern and Heatmap predice la atención, y cada auditoría se vuelve a ejecutar sobre el nuevo diseño.
+
+24
+00:01:26,607 --> 00:01:28,782
+Debajo de todo está el Design Brain.
+
+25
+00:01:28,782 --> 00:01:34,522
+Un grafo de conocimiento vivo, donde requisitos, reglas de marca y decisiones están conectados.
+
+26
+00:01:35,321 --> 00:01:38,521
+Casi trescientos nodos conectados, en un solo proyecto.
+
+27
+00:01:39,321 --> 00:01:41,966
+Y aprende de cada decisión de los diseñadores.
+
+28
+00:01:42,767 --> 00:01:46,025
+Hasta un ochenta por ciento más rápido en prototipado.
+
+29
+00:01:46,025 --> 00:01:47,533
+Tres veces más conceptos.
+
+30
+00:01:47,533 --> 00:01:50,127
+Y cada resultado, revisado por una persona.
+
+31
+00:01:50,927 --> 00:01:54,404
+La IA propone. Los diseñadores deciden. CoDesignAI.
