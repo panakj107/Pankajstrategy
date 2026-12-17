@@ -3,93 +3,157 @@
 Great experiences start long before a screen is designed.
 
 2
-00:00:04,900 --> 00:00:08,868
-For Princess Cruises, we started with the experience guests have today.
+00:00:04,900 --> 00:00:06,090
+For Princess Cruises,
 
 3
-00:00:09,668 --> 00:00:14,959
-Using CoDesignAI, from Experience HBU. Powered by CXNova.
+00:00:06,090 --> 00:00:08,868
+we started with the experience guests have today.
 
 4
-00:00:16,259 --> 00:00:21,699
-Before we designed a single screen, a team of AI design agents researched the current site.
+00:00:09,668 --> 00:00:13,240
+Especially online check-in. Personal details, payment,
 
 5
-00:00:22,499 --> 00:00:25,480
-Site Intelligence audited princess. com.
+00:00:13,240 --> 00:00:16,018
+travel documents and the passage contract,
 
 6
-00:00:25,480 --> 00:00:29,354
-SEO, security, mobile, technology and tone of voice.
+00:00:16,018 --> 00:00:19,325
+across separate pages and a separate payment flow,
 
 7
-00:00:29,354 --> 00:00:32,931
-It even predicted the guests the site speaks to.
+00:00:19,325 --> 00:00:22,169
+in a look that doesn't match princess. com.
 
 8
-00:00:33,731 --> 00:00:39,811
-The accessibility agent tested pages against WCAG, with evidence for every finding.
+00:00:22,969 --> 00:00:28,260
+Using CoDesignAI, from Experience HBU. Powered by CXNova.
 
 9
-00:00:40,611 --> 00:00:46,200
-The Heuristic Auditor reviewed the journeys, and turned its findings into a remediation roadmap.
+00:00:29,560 --> 00:00:31,722
+Before we designed a single screen,
 
 10
-00:00:47,000 --> 00:00:50,475
-One journey stood out. Online check-in is hard to find.
+00:00:31,722 --> 00:00:35,491
+a team of AI design agents researched the current experience.
 
 11
-00:00:50,475 --> 00:00:55,277
-It's three taps deep on mobile, and missing from the top ten search results.
+00:00:36,291 --> 00:00:39,063
+Site Intelligence audited princess. com,
 
 12
-00:00:56,077 --> 00:00:59,456
-Next, the Style Guide Extractor turned princess.
+00:00:39,063 --> 00:00:41,765
+from SEO and security to tone of voice,
 
 13
-00:00:59,456 --> 00:01:02,343
-com into a living Princess design system.
+00:00:41,765 --> 00:00:44,398
+and predicted the guests it speaks to.
 
 14
-00:01:02,343 --> 00:01:05,229
-Tokens and components, in light and dark.
+00:00:45,197 --> 00:00:48,904
+The accessibility agent tested pages against WCAG,
 
 15
-00:01:06,029 --> 00:01:09,874
-Then the prototyping agent designed with all of that context.
+00:00:48,904 --> 00:00:51,277
+with evidence for every finding.
 
 16
-00:01:09,874 --> 00:01:12,962
-A cruise search that feels unmistakably Princess,
+00:00:52,077 --> 00:00:54,666
+The Heuristic Auditor reviewed the journeys,
 
 17
-00:01:13,763 --> 00:01:20,078
-and an online check-in that's easy to find and easy to finish, with everything guests need before they start.
+00:00:54,666 --> 00:00:57,666
+and turned its findings into a remediation roadmap.
 
 18
-00:01:20,877 --> 00:01:26,018
-Every screen is real code, and goes to Figma in one click, ready for your designers.
+00:00:58,467 --> 00:01:01,969
+One journey stood out. Online check-in is hard to find.
 
 19
-00:01:26,819 --> 00:01:31,145
-Every finding, token and decision is connected in the Design Brain.
+00:01:01,969 --> 00:01:03,943
+It's three taps deep on mobile,
 
 20
-00:01:31,145 --> 00:01:34,115
-Nothing gets lost between research and design.
+00:01:03,943 --> 00:01:06,744
+and missing from the top ten search results.
 
 21
-00:01:34,915 --> 00:01:38,927
-That's how we'll use CoDesignAI in execution with Princess.
+00:01:07,544 --> 00:01:10,923
+Next, the Style Guide Extractor turned princess.
 
 22
-00:01:38,927 --> 00:01:41,647
-Research first. Design with your system.
+00:01:10,923 --> 00:01:13,810
+com into a living Princess design system.
 
 23
-00:01:41,647 --> 00:01:43,619
-And validate every iteration.
+00:01:13,810 --> 00:01:16,696
+Tokens and components, in light and dark.
 
 24
-00:01:44,819 --> 00:01:47,315
+00:01:17,496 --> 00:01:21,361
+Then the prototyping agent designed with all of that context.
+
+25
+00:01:21,361 --> 00:01:25,035
+An online check-in that's easy to find and easy to finish,
+
+26
+00:01:25,035 --> 00:01:27,949
+with everything guests need before they start.
+
+27
+00:01:28,749 --> 00:01:32,747
+And the same Princess design system carries across the wider journey,
+
+28
+00:01:32,747 --> 00:01:34,253
+from cruise search onward.
+
+29
+00:01:35,053 --> 00:01:37,676
+Every prototype goes to Figma in one click,
+
+30
+00:01:37,676 --> 00:01:39,810
+ready for your designers to refine.
+
+31
+00:01:40,611 --> 00:01:41,523
+Every finding,
+
+32
+00:01:41,523 --> 00:01:44,910
+token and decision is connected in the Design Brain.
+
+33
+00:01:44,910 --> 00:01:47,907
+Nothing gets lost between research and design.
+
+34
+00:01:48,707 --> 00:01:52,124
+This is the real knowledge graph for the Princess project.
+
+35
+00:01:52,124 --> 00:01:54,422
+More than four hundred connected nodes,
+
+36
+00:01:54,422 --> 00:01:56,131
+built from forty-eight files.
+
+37
+00:01:56,931 --> 00:02:00,943
+That's how we'll use CoDesignAI in execution with Princess.
+
+38
+00:02:00,943 --> 00:02:03,663
+Research first. Design with your system.
+
+39
+00:02:03,663 --> 00:02:05,635
+And validate every iteration.
+
+40
+00:02:06,835 --> 00:02:09,331
 AI proposes. Designers decide.
